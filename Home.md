@@ -1,28 +1,28 @@
 # Orion
 
-Orion is a lightweight remote administration tool written in C# / .NET. It provides an intuitive operator console (the *server*) and a client agent that runs on the target machine, with stable, encrypted communication between them.
+Orion 是一个使用 C# / .NET 编写的轻量级远程管理工具。它提供一个直观的操作端控制台（**服务端**）和一个运行在目标机器上的**客户端**，两者之间通过稳定、加密的通道进行通信。
 
-Orion is intended for **legitimate and authorized** use only — remote technical support, day-to-day system administration, security assessment, and authorized red-team exercises. The project is licensed under **GPL-3.0** (free and open source).
+Orion **仅限合法且已获得授权的场景使用**——远程技术支持、日常系统管理、安全评估，以及经过授权的红队演练。项目采用 **GPL-3.0** 许可（免费且开源）。
 
-## Documentation
+## 文档
 
-### Tutorials (中文)
+### 使用教程
 
-- [首次运行](首次运行) — First launch: legal disclaimer, certificate wizard and the main window
-- [设置](设置) — Listener options, Telegram notifications and the built-in FRP tunnel (with a full ChmlFrp walkthrough)
-- [构建客户端](构建客户端) — Building a client with the builder (basic, connection, installation and assembly settings)
+- [首次运行](首次运行) — 免责声明、证书向导与主界面介绍
+- [设置](设置) — 监听端口、Telegram 通知、内置 FRP 隧道（含 ChmlFrp 完整联动示例）
+- [构建客户端](构建客户端) — 使用生成器构建客户端（基本设置 / 连接设置 / 安装设置 / 程序集设置）
 
-### Developer Guides (English)
+### 开发文档
 
-- [Building from Source](Building-from-Source) — prerequisites and how to compile the server and client
-- [Features](Features) — a summary of what Orion can do
-- [Plugin Development](Plugin-Development) — authoring server-side and client-side plugins
-- [FAQ](FAQ) — common questions and troubleshooting
+- [从源码构建](从源码构建) — 编译服务端与客户端的前置条件和步骤
+- [功能](功能) — Orion 的能力总览
+- [插件开发](插件开发) — 编写服务端插件与客户端插件
+- [常见问题](常见问题) — 常见疑问与排查
 
-## License
+## 许可
 
-Orion is distributed under the GNU General Public License v3.0. The full text is in [LICENSE.md](https://github.com/SilverFox-201105/Orion-RAT/blob/main/LICENSE.md). Any redistribution, including modified versions, must remain under GPL-3.0 and preserve the copyright and license notices.
+Orion 遵循 GNU 通用公共许可证第 3 版（GPL-3.0）发布，完整文本见 [LICENSE.md](https://github.com/SilverFox-201105/Orion-RAT/blob/main/LICENSE.md)。任何再分发（包括修改版本）都必须继续采用 GPL-3.0，并保留版权与许可声明。
 
-## Acknowledgements
+## 致谢
 
-Orion derives parts of its code from the open-source project **Quasar RAT** (MIT License, Copyright (c) 2025 MaxXor); those parts are provided under their original MIT terms.
+Orion 的部分代码源自开源项目 **Quasar RAT**（MIT 许可，Copyright (c) 2025 MaxXor），该部分沿用其原始 MIT 条款。
