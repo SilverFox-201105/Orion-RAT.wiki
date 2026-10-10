@@ -140,6 +140,28 @@ void ClearPluginMenuItems();
 
 Menu detail: same-named menu items are **replaced**; every hot-reload rebuilds the menus you added in `Initialize`, so **do not cache menu objects yourself**.
 
+### Context-menu icons
+
+`AddClientContextMenuItem` accepts an `Icon` parameter on four of its six overloads, so a plugin can render its own icon next to a menu entry. Both the grouping (section) parent and the leaf command items display the icon.
+
+```csharp
+using System.Drawing;
+
+// Section with an icon — the parent menu carries the icon
+_context.AddClientContextMenuItem("My Plugin", "Scan", myIcon, clients => { /* ... */ });
+
+// Leaf command under a path, with an icon
+_context.AddClientContextMenuItemPath(@"My Plugin\Tools", "Ping", myIcon, clients => { /* ... */ });
+```
+
+Notes:
+
+- The icon type is `System.Drawing.Icon`.
+- The icon is automatically scaled to the console's DPI (`DpiImageScaling`), so supply a reasonably sized source icon (e.g. 16×16 or 32×32).
+- Grouping (section) menus show the icon by default. Leaf command items also show the icon — the console keeps the dropdown image margin and switches the item to `ImageAndText` whenever an icon is supplied, so the picture is never suppressed.
+- Without an icon, leaf items render as plain text, keeping the menu compact for text-only entries.
+
+
 ## 3. Client plugin (`IUniversalPlugin`)
 
 ```csharp
