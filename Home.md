@@ -6,6 +6,14 @@ Orion is intended for **legitimate and authorized** use only — remote technica
 
 ## Documentation
 
+### Tutorials (中文)
+
+- [首次运行](首次运行) — First launch: legal disclaimer, certificate wizard and the main window
+- [设置](设置) — Listener options, Telegram notifications and the built-in FRP tunnel (with a full ChmlFrp walkthrough)
+- [构建客户端](构建客户端) — Building a client with the builder (basic, connection, installation and assembly settings)
+
+### Developer Guides (English)
+
 - [Building from Source](Building-from-Source) — prerequisites and how to compile the server and client
 - [Features](Features) — a summary of what Orion can do
 - [Plugin Development](Plugin-Development) — authoring server-side and client-side plugins
